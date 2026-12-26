@@ -1,0 +1,37 @@
+[
+  {
+    "question": "What is this FAQ chatbot?",
+    "answer": "It is a Python and Streamlit application that finds the closest matching question in a local FAQ knowledge base and returns its answer.",
+    "category": "About"
+  },
+  {
+    "question": "How do I install the project?",
+    "answer": "Create a virtual environment, run pip install -r requirements.txt, and then start the app with streamlit run app.py.",
+    "category": "Setup"
+  },
+  {
+    "question": "Does the chatbot use an online AI API?",
+    "answer": "No. The starter version searches a local FAQ dataset using TF-IDF similarity. No external AI API key is required.",
+    "category": "Technology"
+  },
+  {
+    "question": "How can I add new FAQs?",
+    "answer": "Open data/faqs.json and add another object with question, answer, and category fields. Save the file and restart the app.",
+    "category": "Customization"
+  },
+  {
+    "question": "What happens if no answer is found?",
+    "answer": "The chatbot explains that it could not find a confident match and suggests related questions rather than inventing an answer.",
+    "category": "Features"
+  },
+  {
+    "question": "Which technologies are used?",
+    "answer": "The project uses Python, Streamlit, scikit-learn and NumPy.",
+    "category": "Technology"
+  },
+  {
+    "question": "Can I use my own college FAQs?",
+    "answer": "Yes. Replace the sample entries in data/faqs.json with verified information from your college or department.",
+    "category": "Customization"
+  }
+]\n
